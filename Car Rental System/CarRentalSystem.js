@@ -11,7 +11,7 @@ const prices = {
   SUV:85,
   Luxury:120,
   Van:100,
-  GPSNavigation: 15,
+  GPSNavigation: 10,
   ChildSeat: 8,
   Insurance: 15,
 }
